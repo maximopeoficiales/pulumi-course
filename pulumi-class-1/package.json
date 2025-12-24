@@ -1,13 +1,17 @@
 {
-    "name": "pulumi-class-1",
-    "main": "index.ts",
-    "devDependencies": {
-        "@types/node": "^18",
-        "typescript": "^5.0.0"
-    },
-    "dependencies": {
-        "@pulumi/aws": "^7.0.0",
-        "@pulumi/awsx": "^3.0.0",
-        "@pulumi/pulumi": "^3.113.0"
-    }
+  "name": "pulumi-class-1",
+  "main": "index.ts",
+  "devDependencies": {
+    "@types/node": "^18",
+    "esbuild": "^0.27.2",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@pulumi/aws": "^7.0.0",
+    "@pulumi/awsx": "^3.0.0",
+    "@pulumi/pulumi": "^3.113.0"
+  },
+  "scripts": {
+    "build:lambda": "esbuild lambda/src/handler.ts --bundle --platform=node --target=node18 --outfile=lambda/dist/handler.js"
+  }
 }
