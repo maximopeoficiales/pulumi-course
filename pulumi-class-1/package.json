@@ -2,6 +2,7 @@
   "name": "pulumi-class-1",
   "main": "index.ts",
   "devDependencies": {
+    "@types/aws-lambda": "^8.10.159",
     "@types/node": "^18",
     "esbuild": "^0.27.2",
     "typescript": "^5.0.0"
@@ -12,6 +13,6 @@
     "@pulumi/pulumi": "^3.113.0"
   },
   "scripts": {
-    "build:lambda": "esbuild lambda/src/handler.ts --bundle --platform=node --target=node18 --outfile=lambda/dist/handler.js"
+    "build:lambda": "esbuild lambda/src/handler.ts --bundle --platform=node --target=node18 --tsconfig=lambda/tsconfig.json --outfile=lambda/dist/handler.js"
   }
 }
