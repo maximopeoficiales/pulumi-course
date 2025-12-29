@@ -1,0 +1,5 @@
+encryptionsalt: v1:M2gDLE88VSM=:v1:kTZOwaJiAfczasfZ:pAiA9F//AxlSqkIDd7+/4OOOpdJiJw==
+config:
+  aws:region: us-east-1
+  aws:profile: maximopeoficiales
+
